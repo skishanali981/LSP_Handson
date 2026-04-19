@@ -1,7 +1,6 @@
 /*Header file for Doubly Linked List*/
 
 typedef struct dll_node_{
-
     void *data;
     struct dll_node_ *left;
     struct dll_node_ *right;
@@ -10,7 +9,6 @@ typedef struct dll_node_{
 typedef struct dll_{
     dll_node_t *head;
 } dll_t;
-
 
 /* Public Function declaration to create and return
  * a new empty doubly linked list*/
@@ -21,7 +19,6 @@ get_new_dll();
  *  data to DLL*/
 int
 add_data_to_dll(dll_t *dll, void *appn_data);
-
 
 /*More functions*/
 int  /*return 0 on success and -1 on failure*/

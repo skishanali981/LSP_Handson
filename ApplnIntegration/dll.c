@@ -18,7 +18,8 @@ get_new_dll(){
 int
 add_data_to_dll (dll_t *dll, void *app_data){
 
-    if(!dll || !app_data) return -1;
+    if(!dll || !app_data) 
+        return -1;
     
     dll_node_t *dll_new_node = calloc(1, sizeof(dll_node_t));
     dll_new_node->left = NULL;
@@ -37,4 +38,3 @@ add_data_to_dll (dll_t *dll, void *app_data){
     dll->head = dll_new_node;
     return 0;
 }
-
